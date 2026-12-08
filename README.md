@@ -158,28 +158,7 @@
       <sub>Persisted state, burnout, XP/levels, achievements, procedural audio, and bounded tick-loop gameplay.</sub>
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Debyte404/Morse32">Morse32</a></h3>
-      <p>ESP32 multi-button Morse interpreter with TFT output.</p>
-      <p>
-        <img alt="ESP32" src="https://img.shields.io/badge/ESP32-111827?style=flat-square">
-        <img alt="Input Timing" src="https://img.shields.io/badge/Input%20timing-8B5CF6?style=flat-square">
-        <img alt="TFT" src="https://img.shields.io/badge/TFT%20display-F43F5E?style=flat-square">
-      </p>
-      <sub>Timing windows, debouncing, letter segmentation, word segmentation, and embedded UI feedback.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Debyte404/OPEN-GlobularInfo">OPEN GlobularInfo</a></h3>
-      <p>Itinerary helper and hackathon-ready travel planning app.</p>
-      <p>
-        <img alt="React" src="https://img.shields.io/badge/React-149ECA?style=flat-square&logo=react&logoColor=white">
-        <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white">
-        <img alt="Express" src="https://img.shields.io/badge/Express-111827?style=flat-square&logo=express&logoColor=white">
-      </p>
-      <sub>A practical web app surface for planning, browsing, and itinerary support.</sub>
-    </td>
-  </tr>
+
 </table>
 
 ## &#128008; Experience
