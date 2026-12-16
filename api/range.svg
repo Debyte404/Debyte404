@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="352" viewBox="0 0 880 352" role="img" aria-label="Language distribution across 32 public source repositories: JavaScript 42.4%, HTML 20.6%, C++ 9.5%, Python 8.9%, CSS 7.9%, TypeScript 4.0%, Other 6.6%">
-<title>Language distribution across 32 public source repositories: JavaScript 42.4%, HTML 20.6%, C++ 9.5%, Python 8.9%, CSS 7.9%, TypeScript 4.0%, Other 6.6%</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="352" viewBox="0 0 880 352" role="img" aria-label="Language distribution across 32 public source repositories: JavaScript 42.2%, HTML 20.6%, C++ 9.5%, Python 9.2%, CSS 7.9%, TypeScript 3.9%, Other 6.6%">
+<title>Language distribution across 32 public source repositories: JavaScript 42.2%, HTML 20.6%, C++ 9.5%, Python 9.2%, CSS 7.9%, TypeScript 3.9%, Other 6.6%</title>
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
     <stop offset="0" stop-color="#0d1a1e"/>
@@ -41,19 +41,19 @@
 <text class="lbl" x="856" y="44" text-anchor="end" fill="#6f837c">UPDATED 2026-12-16</text>
 <circle cx="132" cy="226" r="80" fill="none" stroke="#18272e"/>
 <circle cx="132" cy="226" r="80" fill="none" stroke="#f6b45a" stroke-width="1" opacity=".26" stroke-dasharray="2 9" class="draw"/>
-<circle cx="132" cy="226" r="64" fill="none" stroke="#f1e05a" stroke-width="22" stroke-linecap="round" stroke-dasharray="167.73 234.39" stroke-dashoffset="-0.00" transform="rotate(-90 132 226)"/>
-<circle cx="132" cy="226" r="64" fill="none" stroke="#e34c26" stroke-width="22" stroke-linecap="round" stroke-dasharray="80.38 321.74" stroke-dashoffset="-170.33" transform="rotate(-90 132 226)"/>
-<circle cx="132" cy="226" r="64" fill="none" stroke="#f34b7d" stroke-width="22" stroke-linecap="round" stroke-dasharray="35.70 366.42" stroke-dashoffset="-253.31" transform="rotate(-90 132 226)"/>
-<circle cx="132" cy="226" r="64" fill="none" stroke="#3572A5" stroke-width="22" stroke-linecap="round" stroke-dasharray="33.34 368.79" stroke-dashoffset="-291.62" transform="rotate(-90 132 226)"/>
-<circle cx="132" cy="226" r="64" fill="none" stroke="#563d7c" stroke-width="22" stroke-linecap="round" stroke-dasharray="29.34 372.79" stroke-dashoffset="-327.56" transform="rotate(-90 132 226)"/>
-<circle cx="132" cy="226" r="64" fill="none" stroke="#3178c6" stroke-width="22" stroke-linecap="round" stroke-dasharray="13.31 388.82" stroke-dashoffset="-359.49" transform="rotate(-90 132 226)"/>
-<circle cx="132" cy="226" r="64" fill="none" stroke="#6e7681" stroke-width="22" stroke-linecap="round" stroke-dasharray="24.12 378.00" stroke-dashoffset="-375.40" transform="rotate(-90 132 226)"/>
+<circle cx="132" cy="226" r="64" fill="none" stroke="#f1e05a" stroke-width="22" stroke-linecap="round" stroke-dasharray="167.30 234.83" stroke-dashoffset="-0.00" transform="rotate(-90 132 226)"/>
+<circle cx="132" cy="226" r="64" fill="none" stroke="#e34c26" stroke-width="22" stroke-linecap="round" stroke-dasharray="80.17 321.95" stroke-dashoffset="-169.90" transform="rotate(-90 132 226)"/>
+<circle cx="132" cy="226" r="64" fill="none" stroke="#f34b7d" stroke-width="22" stroke-linecap="round" stroke-dasharray="35.61 366.52" stroke-dashoffset="-252.67" transform="rotate(-90 132 226)"/>
+<circle cx="132" cy="226" r="64" fill="none" stroke="#3572A5" stroke-width="22" stroke-linecap="round" stroke-dasharray="34.28 367.85" stroke-dashoffset="-290.87" transform="rotate(-90 132 226)"/>
+<circle cx="132" cy="226" r="64" fill="none" stroke="#563d7c" stroke-width="22" stroke-linecap="round" stroke-dasharray="29.25 372.87" stroke-dashoffset="-327.75" transform="rotate(-90 132 226)"/>
+<circle cx="132" cy="226" r="64" fill="none" stroke="#3178c6" stroke-width="22" stroke-linecap="round" stroke-dasharray="13.27 388.86" stroke-dashoffset="-359.60" transform="rotate(-90 132 226)"/>
+<circle cx="132" cy="226" r="64" fill="none" stroke="#6e7681" stroke-width="22" stroke-linecap="round" stroke-dasharray="24.06 378.07" stroke-dashoffset="-375.47" transform="rotate(-90 132 226)"/>
 <circle cx="132" cy="226" r="49.0" fill="#0d161a"/>
 <text class="met" x="132" y="229" text-anchor="middle" font-size="25" fill="#eef4ef">8.4</text>
 <text class="lbl" x="132" y="245" text-anchor="middle" fill="#6f837c">MB · 32 REPOS</text>
 <circle cx="281" cy="163" r="5" fill="#f1e05a"/>
 <text class="sans" x="296" y="168" font-size="14.5" font-weight="600" fill="#eef4ef">JavaScript</text>
-<text class="note" x="480" y="168" text-anchor="end" fill="#a4b4ad" style="font-size:11px">42.4%</text>
+<text class="note" x="480" y="168" text-anchor="end" fill="#a4b4ad" style="font-size:11px">42.2%</text>
 <text class="note" x="550" y="168" text-anchor="end" fill="#6f837c" style="font-size:10.5px">3.6 MB</text>
 <circle cx="281" cy="207" r="5" fill="#e34c26"/>
 <text class="sans" x="296" y="212" font-size="14.5" font-weight="600" fill="#eef4ef">HTML</text>
@@ -65,15 +65,15 @@
 <text class="note" x="550" y="256" text-anchor="end" fill="#6f837c" style="font-size:10.5px">0.8 MB</text>
 <circle cx="281" cy="295" r="5" fill="#3572A5"/>
 <text class="sans" x="296" y="300" font-size="14.5" font-weight="600" fill="#eef4ef">Python</text>
-<text class="note" x="480" y="300" text-anchor="end" fill="#a4b4ad" style="font-size:11px">8.9%</text>
-<text class="note" x="550" y="300" text-anchor="end" fill="#6f837c" style="font-size:10.5px">0.7 MB</text>
+<text class="note" x="480" y="300" text-anchor="end" fill="#a4b4ad" style="font-size:11px">9.2%</text>
+<text class="note" x="550" y="300" text-anchor="end" fill="#6f837c" style="font-size:10.5px">0.8 MB</text>
 <circle cx="577" cy="163" r="5" fill="#563d7c"/>
 <text class="sans" x="592" y="168" font-size="14.5" font-weight="600" fill="#eef4ef">CSS</text>
 <text class="note" x="776" y="168" text-anchor="end" fill="#a4b4ad" style="font-size:11px">7.9%</text>
 <text class="note" x="846" y="168" text-anchor="end" fill="#6f837c" style="font-size:10.5px">0.7 MB</text>
 <circle cx="577" cy="207" r="5" fill="#3178c6"/>
 <text class="sans" x="592" y="212" font-size="14.5" font-weight="600" fill="#eef4ef">TypeScript</text>
-<text class="note" x="776" y="212" text-anchor="end" fill="#a4b4ad" style="font-size:11px">4.0%</text>
+<text class="note" x="776" y="212" text-anchor="end" fill="#a4b4ad" style="font-size:11px">3.9%</text>
 <text class="note" x="846" y="212" text-anchor="end" fill="#6f837c" style="font-size:10.5px">0.3 MB</text>
 <circle cx="577" cy="251" r="5" fill="#6e7681"/>
 <text class="sans" x="592" y="256" font-size="14.5" font-weight="600" fill="#eef4ef">Other</text>
