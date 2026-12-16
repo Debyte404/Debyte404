@@ -421,7 +421,7 @@ def render_work(stats):
 
 
 def render_range(stats):
-    h = 288
+    h = 352
     bands = stats["repos"]["bytes"]
     langs = stats["languages"]
     named = langs[:6]
@@ -429,24 +429,28 @@ def render_range(stats):
     slices = [(name, n, LANG_COLORS.get(name, MUTED)) for name, n in named]
     if rest:
         slices.append(("Other", rest, LANG_COLORS["Other"]))
+    repos = stats["repos"]["source"]
 
     body = []
-    body.append(f'<text class="lbl" x="24" y="42" fill="{AMBER}">FIG. 03 — RANGE / PUBLIC CODE FOOTPRINT</text>')
-    body.append(f'<text class="title" x="24" y="86" font-size="32" fill="{TEXT}">What I write here.</text>')
+    body.append(f'<text class="lbl" x="24" y="44" fill="{AMBER}">FIG. 03 — RANGE / PUBLIC CODE FOOTPRINT</text>')
+    body.append(f'<text class="title" x="24" y="90" font-size="33" fill="{TEXT}">What I write here.</text>')
     body.append(
-        f'<text class="sans" x="24" y="109" font-size="12.5" fill="{SUB}">'
-        f'Bytes across {stats["repos"]["source"]} public source repositories, live from the GitHub API.</text>'
+        f'<text class="sans" x="24" y="118" font-size="13" fill="{SUB}">'
+        f'Bytes across {repos} public source repositories, live from the GitHub API.</text>'
     )
     body.append(
-        f'<text class="lbl" x="856" y="42" text-anchor="end" fill="{MUTED}">'
+        f'<text class="lbl" x="856" y="44" text-anchor="end" fill="{MUTED}">'
         f'UPDATED {esc(stats.get("updated", ""))}</text>'
     )
 
-    cx, cy, r, sw = 128, 178, 62, 22
+    cx, cy, r, sw = 132, 226, 64, 22
     circ = 2 * math.pi * r
-    gap = 2.4
-    body.append(f'<circle cx="{cx}" cy="{cy}" r="{r + 22}" fill="none" stroke="{HAIR}"/>')
-    body.append(f'<circle cx="{cx}" cy="{cy}" r="{r + 22}" fill="none" stroke="{AMBER}" stroke-width="1" opacity=".28" stroke-dasharray="2 9" class="draw"/>')
+    gap = 2.6
+    body.append(f'<circle cx="{cx}" cy="{cy}" r="{r + 16}" fill="none" stroke="{HAIR}"/>')
+    body.append(
+        f'<circle cx="{cx}" cy="{cy}" r="{r + 16}" fill="none" stroke="{AMBER}" stroke-width="1" '
+        f'opacity=".26" stroke-dasharray="2 9" class="draw"/>'
+    )
     offset = 0.0
     for name, nbytes, color in slices:
         frac = nbytes / bands
@@ -459,28 +463,28 @@ def render_range(stats):
         )
         offset += seg
     body.append(f'<circle cx="{cx}" cy="{cy}" r="{r - sw / 2 - 4}" fill="{PANEL}"/>')
-    body.append(f'<text class="met" x="{cx}" y="{cy + 2}" text-anchor="middle" font-size="23" fill="{TEXT}">{fmt_bytes(bands).split()[0]}</text>')
-    body.append(f'<text class="lbl" x="{cx}" y="{cy + 17}" text-anchor="middle" fill="{MUTED}">MB · {stats["repos"]["source"]} REPOS</text>')
+    body.append(f'<text class="met" x="{cx}" y="{cy + 3}" text-anchor="middle" font-size="25" fill="{TEXT}">{fmt_bytes(bands).split()[0]}</text>')
+    body.append(f'<text class="lbl" x="{cx}" y="{cy + 19}" text-anchor="middle" fill="{MUTED}">MB · {repos} REPOS</text>')
 
-    lx = [270, 572]
-    ly = [132, 162, 192, 222]
+    lx = [276, 572]
+    ly = [168, 212, 256, 300]
     for i, (name, nbytes, color) in enumerate(slices):
         col, row = i // 4, i % 4
         x = lx[col]
         y = ly[row]
         pct = 100.0 * nbytes / bands
-        body.append(f'<circle cx="{x + 5}" cy="{y - 4.5}" r="4.5" fill="{color}"/>')
-        body.append(f'<text class="sans" x="{x + 18}" y="{y}" font-size="13.5" font-weight="600" fill="{TEXT}">{esc(name)}</text>')
-        body.append(f'<text class="note" x="{x + 240}" y="{y}" text-anchor="end" fill="{SUB}">{pct:.1f}%</text>')
-        body.append(f'<text class="note" x="{x + 240}" y="{y + 13}" text-anchor="end" fill="{MUTED}">{fmt_bytes(nbytes)}</text>')
+        body.append(f'<circle cx="{x + 5}" cy="{y - 5}" r="5" fill="{color}"/>')
+        body.append(f'<text class="sans" x="{x + 20}" y="{y}" font-size="14.5" font-weight="600" fill="{TEXT}">{esc(name)}</text>')
+        body.append(f'<text class="note" x="{x + 204}" y="{y}" text-anchor="end" fill="{SUB}" style="font-size:11px">{pct:.1f}%</text>')
+        body.append(f'<text class="note" x="{x + 274}" y="{y}" text-anchor="end" fill="{MUTED}" style="font-size:10.5px">{fmt_bytes(nbytes)}</text>')
 
     body.append(
-        f'<text class="note" x="24" y="268" fill="{MUTED}">'
-        f'Bytes measured from GitHub\'s languages API across non-fork source repositories. Not a claim about work landed upstream.</text>'
+        f'<text class="note" x="24" y="334" fill="{MUTED}">'
+        f'GitHub languages API · non-fork source repositories · bytes, not upstream work.</text>'
     )
     return svg(
         W, h,
-        f"Language distribution across {stats['repos']['source']} public source repositories: "
+        f"Language distribution across {repos} public source repositories: "
         + ", ".join(f"{name} {100 * n / bands:.1f}%" for name, n, _ in slices),
         "", "\n".join(body),
     )

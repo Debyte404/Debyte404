@@ -57,12 +57,10 @@
 
 <p align="center"><img src="api/range.svg" width="100%" alt="Language distribution by bytes across public source repositories, live from the GitHub API"></p>
 
-```text
-Systems   C, C++, Rust, CUDA, Lean 4, compilers, GPU kernels, Linux, embedded, profiling
-Graphics  Compute shaders, raytracing, wave-corrected caustics, Blender, Unity
-Product   TypeScript, React, Next.js, Django, PostgreSQL, TailwindCSS, Node.js
-Hardware  ESP32, ESP-NOW, BLE, OTA, ST7735, PlatformIO, Arduino
-```
+- **Systems** — C, C++, Rust, CUDA, Lean 4, compilers, GPU kernels, Linux, embedded, profiling
+- **Graphics** — Compute shaders, raytracing, wave-corrected caustics, Blender, Unity
+- **Product** — TypeScript, React, Next.js, Django, PostgreSQL, TailwindCSS, Node.js
+- **Hardware** — ESP32, ESP-NOW, BLE, OTA, ST7735, PlatformIO, Arduino
 
 ## Pulse
 
