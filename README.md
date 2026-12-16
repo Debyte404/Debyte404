@@ -1,16 +1,17 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:0EA5E9,50:8B5CF6,100:F43F5E&text=Ankit%20Chetri&font=Doto&fontColor=FFFFFF&fontSize=54&fontAlignY=36&desc=Cat-coded%20Frontend%20Engineer%20%7C%20Systems%20Learner%20%7C%20Hardware%20Builder&descSize=16&descAlignY=58" alt="Ankit Chetri - Cat-coded Frontend Engineer, Systems Learner, Hardware Builder" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:0EA5E9,50:8B5CF6,100:F43F5E&text=Ankit%20Chetri&font=Doto&fontColor=FFFFFF&fontSize=54&fontAlignY=36&desc=Cat-coded%20Systems%20%26%20Frontend%20Engineer%20%7C%20OSS%20Contributor%20%7C%20Hardware%20Builder&descSize=16&descAlignY=58" alt="Ankit Chetri - Cat-coded Systems and Frontend Engineer, OSS Contributor, Hardware Builder" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Doto&weight=800&size=30&duration=2600&pause=800&color=F43F5E&center=true&vCenter=true&width=900&lines=cat-coded+builder+with+sharp+debugging+claws;frontend+polish+%2B+systems+curiosity;GPU+rays+%2B+ESP32+paws+%2B+C+internals;shipping+clean+interfaces+one+soft+paw+at+a+time" alt="Typing SVG with Doto font" />
+  <img src="https://readme-typing-svg.demolab.com?font=Doto&weight=800&size=30&duration=2600&pause=800&color=F43F5E&center=true&vCenter=true&width=900&lines=cat-coded+builder+with+sharp+debugging+claws;4+merged+PRs+in+NVIDIA+Warp%2C+MuJoCo+Warp%2C+polychrom%2C+3DGRUT;GPU+rays+%2B+ESP32+paws+%2B+wave-corrected+caustics;shipping+clean+interfaces+one+soft+paw+at+a+time" alt="Typing SVG with Doto font" />
 </p>
 
 <p align="center">
-  <a href="https://debyte.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-debyte.vercel.app-111827?style=for-the-badge&logo=vercel&logoColor=white"></a>
+  <a href="https://debyte.space/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-debyte.space-111827?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
   <a href="https://github.com/Debyte404"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Debyte404-181717?style=for-the-badge&logo=github&logoColor=white"></a>
   <a href="https://www.linkedin.com/in/ankit-chetri-debyte-910b46300/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Ankit%20Chetri-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <a href="mailto:ankit.byte.404@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-ankit.byte.404%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
+  <a href="https://orcid.org/0009-0004-2672-3503"><img alt="ORCID" src="https://img.shields.io/badge/ORCID-0009--0004--2672--3503-A6CE39?style=for-the-badge&logo=orcid&logoColor=white"></a>
 </p>
 
 <p align="center">
@@ -26,19 +27,21 @@
     <td width="62%" valign="top">
       <h2>Hi, I am Ankit - aka Debyte</h2>
       <p>
-        I build polished web products, graphics experiments, and embedded devices.
-        My work moves between production frontend engineering, systems learning,
-        shader experiments, and ESP32 hardware projects.
+        I build production web products, graphics research, open-source performance
+        work, and embedded devices. My work moves between frontend engineering,
+        compilers and GPU kernels, shader experiments, and ESP32 hardware projects.
       </p>
       <p>
-        Currently, I am shipping reader, author, and admin experiences at
-        <b>NovelPedia</b>, while building my own labs around raytracing,
-        Git internals, handheld consoles, and hardware control.
+        I recently shipped reader, author, and admin experiences at
+        <b>NovelPedia</b> (May-Aug 2026) and landed four merged PRs in
+        <b>NVIDIA Warp</b>, <b>MuJoCo Warp</b>, <b>polychrom</b>, and <b>3DGRUT</b>.
+        I am currently building <b>LUMENFOLD</b>, ongoing research on wave-corrected
+        caustics over photon splatting.
       </p>
       <p>
-        <b>Current direction:</b> product engineering with a low-level edge -
-        clean interfaces, strong debugging, and curiosity for how things work
-        beneath the abstraction.
+        <b>Current direction:</b> systems and performance engineering with a product
+        edge - clean interfaces, measured optimizations, and curiosity for how things
+        work beneath the abstraction. Open to research apprenticeships and internships.
       </p>
     </td>
     <td width="38%" align="center" valign="top">
@@ -68,8 +71,12 @@
 <table>
   <tr>
     <td align="center" width="25%">
-      <h3>&#128062; 21+</h3>
-      <sub>merged production PRs</sub>
+      <h3>&#128062; 25+</h3>
+      <sub>merged PRs (production + OSS)</sub>
+    </td>
+    <td align="center" width="25%">
+      <h3>&#128640; 4</h3>
+      <sub>merged open-source PRs</sub>
     </td>
     <td align="center" width="25%">
       <h3>&#127942; 3</h3>
@@ -77,11 +84,7 @@
     </td>
     <td align="center" width="25%">
       <h3>&#128008; ESP32</h3>
-      <sub>hardware and control logic</sub>
-    </td>
-    <td align="center" width="25%">
-      <h3>&#128062; C / GPU</h3>
-      <sub>systems and graphics labs</sub>
+      <sub>consoles, ESP-NOW, BLE, OTA</sub>
     </td>
   </tr>
 </table>
@@ -95,12 +98,12 @@
       <p>Next.js, React, TailwindCSS, Django, PostgreSQL, dashboards, API integration, layout debugging, and production UX polish.</p>
     </td>
     <td width="33%" valign="top">
-      <h3>Systems and Graphics</h3>
-      <p>C internals, Git object storage, SHA-1 workflows, Unity compute shaders, fragment shaders, GPU buffers, and raytracing.</p>
+      <h3>Systems, Graphics &amp; OSS</h3>
+      <p>C, C++, Rust, CUDA, Lean 4, sum-factorized FEM, wave-corrected caustics, Unity compute shaders, Git internals, and reproducible benchmarking.</p>
     </td>
     <td width="33%" valign="top">
       <h3>Embedded Hardware</h3>
-      <p>ESP32, Arduino, PlatformIO, TFT displays, physical input timing, debouncing, sensors, pumps, and control systems.</p>
+      <p>ESP32, ESP-NOW P2P multiplayer, BLE gamepad/HID, GitHub OTA updates, ST7735 displays, kinematic snapback filtering, sensors, and control systems.</p>
     </td>
   </tr>
 </table>
@@ -108,12 +111,24 @@
 ## &#128008; Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,cs,python,js,ts,html,css,react,nextjs,tailwind,nodejs,flask,django,mongodb,postgres,docker,git,arduino,raspberrypi,linux,unity,blender,vscode&perline=12" alt="C, C++, C#, Python, JavaScript, TypeScript, HTML, CSS, React, Next.js, TailwindCSS, Node.js, Flask, Django, MongoDB, PostgreSQL, Docker, Git, Arduino, Raspberry Pi, Linux, Unity, Blender, VS Code" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,cs,rust,python,js,ts,html,css,react,nextjs,tailwind,nodejs,flask,django,mongodb,postgres,docker,git,arduino,raspberrypi,linux,unity,blender,vscode&perline=12" alt="C, C++, C#, Rust, Python, JavaScript, TypeScript, HTML, CSS, React, Next.js, TailwindCSS, Node.js, Flask, Django, MongoDB, PostgreSQL, Docker, Git, Arduino, Raspberry Pi, Linux, Unity, Blender, VS Code" />
 </p>
 
 ## &#128062; Selected Work
 
 <table>
+  <tr>
+    <td colspan="2" width="100%" valign="top">
+      <h3><a href="https://github.com/Debyte404/LUMENFOLD">LUMENFOLD</a> <sub>ongoing research</sub></h3>
+      <p>Wave-corrected caustics over photon splatting: a fold-aware caustic estimator with a band-local Airy profile and flux-conserving redistribution, benchmarked against PBRT-v4 SPPM, Blender Cycles, and Mitsuba 3.</p>
+      <p>
+        <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white">
+        <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+        <img alt="CMake" src="https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white">
+      </p>
+      <sub>0.917 correlation vs an independent 810k-ray trace (0.853 SPPM, 0.828 Cycles), 99.9% caustic-core coverage, 36 ms bakes vs 34 s SPPM on one scene, and a co-authored 26-page paper.</sub>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Debyte404/Raytracing">Raytracing</a></h3>
@@ -127,13 +142,14 @@
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Debyte404/Meantendo">Meantendo</a></h3>
-      <p>Low-cost ESP32 handheld gaming console with menus and multiple games.</p>
+      <p>Low-cost ESP32 handheld console, BLE controller, and low-latency wireless arcade system.</p>
       <p>
         <img alt="ESP32" src="https://img.shields.io/badge/ESP32-111827?style=flat-square">
-        <img alt="Arduino" src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white">
+        <img alt="ESP-NOW" src="https://img.shields.io/badge/ESP--NOW-8B5CF6?style=flat-square">
+        <img alt="BLE" src="https://img.shields.io/badge/BLE-0EA5E9?style=flat-square&logo=bluetooth&logoColor=white">
         <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white">
       </p>
-      <sub>Joystick and button input, buzzer feedback, animated menus, SPI ST7735 display, Snake, Pong, Tetris, Breakout, and more.</sub>
+      <sub>17 apps/games, sub-2ms ESP-NOW P2P multiplayer, kinematic snapback filtering, Xbox BLE gamepad, GitHub OTA updates, and zero-buffer line raster engine.</sub>
     </td>
   </tr>
   <tr>
@@ -161,11 +177,40 @@
 
 </table>
 
+## &#128640; Open Source Contributions
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/NVIDIA/warp/pull/2539">NVIDIA / Warp</a> <sub>PR #2539</sub></h3>
+      <p>Sum-factorized matrix-free FEM assembly: replaced the generic O(P³Q³) node pass with 1D Lagrange contractions on tensor-product cells, with eligibility checks and generic fallback.</p>
+      <sub>1.35-1.74× faster assembly · 8 Lean 4 theorems · merged Dec 2026</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/google-deepmind/mujoco_warp/pull/2121">Google DeepMind / MuJoCo Warp</a> <sub>PR #2121</sub></h3>
+      <p>Zero-damping Euler fast path: device-side damping check + CUDA-graph-capturable branch skips the redundant implicit solve.</p>
+      <sub>1.82× faster (25,329 → 46,086 steps/s on a 200-link chain) · damped models unchanged · merged Dec 2026</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/open2c/polychrom/pull/88">open2c / polychrom</a> <sub>PR #88</sub></h3>
+      <p>Topology-preservation fixes and conservative spatial grids for simplify, mutual simplify, and linking-number checks.</p>
+      <sub>2.0-3.1× faster simplify · up to 6,398× faster linking checks · 11 Lean 4 theorems · merged Dec 2026</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/nv-tlabs/3dgrut/pull/281">NVIDIA Spatial Intelligence Lab / 3DGRUT</a> <sub>PR #281</sub></h3>
+      <p>Fixed upside-down USD export for −Y camera-down; O(1)-conditioned normalization rewrite, continuous heading, and 12 CI-wired tests.</p>
+      <sub>float32 det(R): 0.9737 → 0.999999985 · 8 Lean 4 theorems · merged Dec 2026</sub>
+    </td>
+  </tr>
+</table>
+
 ## &#128008; Experience
 
 <table>
   <tr>
-    <td width="26%" valign="top"><b>May 2026 - Present</b></td>
+    <td width="26%" valign="top"><b>May 2026 - Aug 2026</b></td>
     <td valign="top">
       <b>Founding Frontend Lead Engineer</b><br>
       <sub>NovelPedia - KarmicSphere Media Pvt. Ltd.</sub>
@@ -203,17 +248,36 @@
 
 <table>
   <tr>
-    <td width="33%" align="center">
+    <td width="25%" align="center">
       <b>2nd Place</b><br>
       <sub>The Fest 3.0 Hackathon, RANDOMIZE MUJ</sub>
     </td>
-    <td width="33%" align="center">
+    <td width="25%" align="center">
       <b>5th Place</b><br>
       <sub>Neurathon, NIT Silchar</sub>
     </td>
-    <td width="33%" align="center">
+    <td width="25%" align="center">
       <b>5th Place</b><br>
       <sub>CALL2CODE, IEEE SB MUJ</sub>
+    </td>
+    <td width="25%" align="center">
+      <b>Certificate of Recognition</b><br>
+      <sub>CodeTantra · ESP32 security research &amp; responsible disclosure · Oct 2026</sub>
+    </td>
+  </tr>
+</table>
+
+## &#128008; Education
+
+<table>
+  <tr>
+    <td width="70%" valign="top">
+      <b>Manipal University Jaipur</b><br>
+      <sub>B.Tech in Computer Science &amp; Engineering · GPA 8.33 · 2025 - 2029</sub><br>
+      <sub>Open to research apprenticeships and internships.</sub>
+    </td>
+    <td width="30%" valign="top" align="right">
+      <sub>Jaipur, India</sub>
     </td>
   </tr>
 </table>
@@ -232,7 +296,9 @@
   &nbsp;&nbsp;|&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/ankit-chetri-debyte-910b46300/"><b>LinkedIn</b></a>
   &nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="https://debyte.vercel.app/"><b>Portfolio</b></a>
+  <a href="https://debyte.space/"><b>Portfolio</b></a>
+  &nbsp;&nbsp;|&nbsp;&nbsp;
+  <a href="https://orcid.org/0009-0004-2672-3503"><b>ORCID</b></a>
 </p>
 
 <p align="center">
