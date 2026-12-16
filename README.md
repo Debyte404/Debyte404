@@ -6,9 +6,9 @@
 
 ## Upstream
 
-<p align="center"><img src="api/oss.svg" width="100%" alt="Four merged open-source pull requests: NVIDIA Warp #2539, MuJoCo Warp #2121, polychrom #88, and 3DGRUT #281"></p>
+<p align="center"><img src="api/oss.svg" width="100%" alt="Five merged open-source pull requests: NVIDIA Warp #2539, MuJoCo Warp #2121, polychrom #88, 3DGRUT #281, and NemoClaw #15386"></p>
 
-<p align="center"><sub><a href="https://github.com/NVIDIA/warp/pull/2539">warp #2539</a> &nbsp;·&nbsp; <a href="https://github.com/google-deepmind/mujoco_warp/pull/2121">mujoco_warp #2121</a> &nbsp;·&nbsp; <a href="https://github.com/open2c/polychrom/pull/88">polychrom #88</a> &nbsp;·&nbsp; <a href="https://github.com/nv-tlabs/3dgrut/pull/281">3dgrut #281</a></sub></p>
+<p align="center"><sub><a href="https://github.com/NVIDIA/warp/pull/2539">warp #2539</a> &nbsp;·&nbsp; <a href="https://github.com/google-deepmind/mujoco_warp/pull/2121">mujoco_warp #2121</a> &nbsp;·&nbsp; <a href="https://github.com/open2c/polychrom/pull/88">polychrom #88</a> &nbsp;·&nbsp; <a href="https://github.com/nv-tlabs/3dgrut/pull/281">3dgrut #281</a> &nbsp;·&nbsp; <a href="https://github.com/NVIDIA/NemoClaw/pull/15386">nemoclaw #15386</a></sub></p>
 
 <details>
 <summary><b>PR notes, with links</b></summary>
@@ -19,6 +19,7 @@
 | **[MuJoCo Warp](https://github.com/google-deepmind/mujoco_warp)** · Python, NVIDIA Warp | **1.82× faster zero-damping Euler steps.** Device-side damping check and CUDA-graph-capturable branch skip the implicit solve when all damping is zero; 25,329 → 46,086 steps/s on a 200-link chain, damped models unchanged. | [#2121](https://github.com/google-deepmind/mujoco_warp/pull/2121) |
 | **[polychrom](https://github.com/open2c/polychrom)** · C++, Python | **2.0–3.1× faster topology simplification.** Fixed knot-changing closing-edge and 2-point ring bugs; conservative spatial grids replace quadratic scans; up to 6,398× faster linking checks. 11 Lean 4 theorems. | [#88](https://github.com/open2c/polychrom/pull/88) |
 | **[3DGRUT](https://github.com/nv-tlabs/3dgrut)** · NVIDIA Spatial Intelligence Lab · Python, NumPy | **Upside-down USD export fixed.** O(1)-conditioned normalization rewrite (float32 det(R): 0.9737 → 0.999999985), continuous heading, 12 CI-wired tests. 8 Lean 4 theorems. | [#281](https://github.com/nv-tlabs/3dgrut/pull/281) |
+| **[NemoClaw](https://github.com/NVIDIA/NemoClaw)** · NVIDIA · Rust | **1,415–1,838× faster snapshot manifest validation**, up to 6,058× at 40,000 entries. One sorted-set range lookup per name replaces the quadratic path-conflict scan (10,000 entries: 7.79 s → 4.24 ms on Windows, 4.42 s → 3.12 ms on WSL2); 4,095-manifest exhaustive test, 332,498-manifest exact-error oracle, 3 Lean 4 theorems. Moved from [#15295](https://github.com/NVIDIA/NemoClaw/pull/15295) as a signed replay; reopened after auto-close. | [#15386](https://github.com/NVIDIA/NemoClaw/pull/15386) |
 
 </details>
 
@@ -69,8 +70,6 @@
 ## Recognition
 
 - **2nd Place**, The Fest 3.0 Hackathon (RANDOMIZE MUJ), 2026 — for ShadowIntern
-- **5th Place**, Neurathon (NIT Silchar), 2026
-- **5th Place**, CALL2CODE Hackathon (IEEE SB @ Manipal University Jaipur), 2026
 - **Certificate of Recognition**, CodeTantra, Oct 2026 — ESP32 security research and responsible disclosure (CT-SR-2026-010)
 
 ---

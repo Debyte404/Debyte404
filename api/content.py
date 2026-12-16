@@ -57,6 +57,19 @@ PRS = [
         foot="float32 det(R) 0.9737 → 0.999999985",
         accent="#3572A5",
     ),
+    dict(
+        key="nemoclaw",
+        org="NVIDIA / NEMOCLAW",
+        pr="PR #15386",
+        metric="1,838×",
+        metric_label="faster snapshot manifest validation",
+        lines=[
+            "Sorted-set range lookup replaces the quadratic path-conflict",
+            "scan. Moved from #15295 as a signed replay; reopened and merged.",
+        ],
+        foot="10,000 entries: 7.79 s → 4.24 ms · 332,498-manifest oracle · 3 Lean 4 theorems",
+        accent="#dea584",
+    ),
 ]
 
 PROJECTS = [

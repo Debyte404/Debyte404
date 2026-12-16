@@ -104,7 +104,7 @@ def fetch_stats():
         },
         "languages": [[k, v] for k, v in languages],
         "contributions": contributions,
-        "oss_merged": old.get("oss_merged", 4),
+        "oss_merged": old.get("oss_merged", 5),
         "production_prs": old.get("production_prs", "21+"),
     }
 

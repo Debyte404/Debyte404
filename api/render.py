@@ -116,7 +116,7 @@ def render_hero(stats):
     h = 334
     contrib = stats["contributions"]["total"]
     stars = stats["repos"]["stars"]
-    oss = stats.get("oss_merged", 4)
+    oss = stats.get("oss_merged", 5)
     prod = stats.get("production_prs", "21+")
 
     rays = []
@@ -195,25 +195,27 @@ def render_hero(stats):
 
 
 def render_oss(stats):
-    h = 574
+    y1, hh = 132, 198
+    y2 = y1 + hh + 16
+    y3 = y2 + hh + 16
+    h = y3 + hh + 24
     defs = ""
     body = []
     body.append(f'<text class="lbl" x="24" y="42" fill="{AMBER}">FIG. 01 — UPSTREAM / OPEN SOURCE</text>')
-    body.append(f'<text class="title" x="24" y="86" font-size="35" fill="{TEXT}">Four merges, four codebases.</text>')
+    body.append(f'<text class="title" x="24" y="86" font-size="35" fill="{TEXT}">Five merges, five codebases.</text>')
     body.append(
         f'<text class="sans" x="24" y="110" font-size="13" fill="{SUB}">'
         f'Each reviewed, measured, and merged by the team that owns the code · December 2026.</text>'
     )
     body.append(head_right(856, 82, f"{len(PRS):02d}", "MERGED PRs"))
 
-    y1, hh = 132, 198
-    y2 = y1 + hh + 16
     wide, narrow, gap = 504, 312, 16
     positions = {
         "warp": (24, y1, wide, hh),
         "mujoco": (24 + wide + gap, y1, narrow, hh),
         "polychrom": (24, y2, narrow, hh),
         "g3d": (24 + narrow + gap, y2, wide, hh),
+        "nemoclaw": (24, y3, W - 48, hh),
     }
 
     for pr in PRS:
@@ -296,9 +298,26 @@ def render_oss(stats):
     body.append(f'<path d="M{ux - 4} {uy - 5} L {ux} {uy - 11} L {ux + 4} {uy - 5}" fill="none" stroke="{AMBER}" stroke-width="1.6"/>')
     body.append(f'<text class="note" x="{ux - 4}" y="{uy - 18}" fill="{AMBER}">+Y</text>')
 
+    # nemoclaw: sorted-set range lookup over a prefix interval
+    x, y, w, _ = positions["nemoclaw"]
+    nx, ny = x + w - 264, y + 54
+    body.append(f'<text class="lbl" x="{nx}" y="{ny}" fill="{MUTED}">SORTED SET · range(name + "/")</text>')
+    for i in range(9):
+        bx = nx + i * 24
+        hit = i in (3, 4, 5)
+        col = AMBER if hit else "#243840"
+        op = ".9" if hit else ".8"
+        body.append(f'<rect x="{bx}" y="{ny + 16}" width="16" height="34" rx="3" fill="{col}" opacity="{op}"/>')
+    body.append(f'<path d="M{nx + 72} {ny + 12} H{nx + 136}" stroke="{AMBER}" stroke-width="1.6"/>')
+    body.append(
+        f'<path d="M{nx + 72} {ny + 7} V{ny + 17} M{nx + 136} {ny + 7} V{ny + 17}" '
+        f'stroke="{AMBER}" stroke-width="1.6"/>'
+    )
+    body.append(f'<text class="note" x="{nx}" y="{ny + 70}" fill="{SUB}">first ≥ prefix decides in O(log n)</text>')
+
     return svg(
         W, h,
-        "Open source contributions: four merged PRs in NVIDIA Warp, MuJoCo Warp, polychrom, and 3DGRUT",
+        "Open source contributions: five merged PRs in NVIDIA Warp, MuJoCo Warp, polychrom, 3DGRUT, and NemoClaw",
         defs, "\n".join(body),
     )
 
@@ -515,7 +534,7 @@ def render_pulse(stats):
         (stats["profile"]["followers"], "FOLLOWERS"),
         (stats["repos"]["stars"], "STARS"),
         (stats["repos"]["source"], "SOURCE REPOS"),
-        (stats.get("oss_merged", 4), "OSS PRs"),
+        (stats.get("oss_merged", 5), "OSS PRs"),
     ]
     for i, (val, label) in enumerate(stat_items):
         x = 24 + (i % 2) * 78

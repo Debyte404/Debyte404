@@ -44,7 +44,7 @@
 <text class="lbl" x="102" y="161" fill="#6f837c" style="font-size:8.2px;letter-spacing:.9px">STARS</text>
 <text class="met" x="24" y="196" font-size="21" fill="#eef4ef">32</text>
 <text class="lbl" x="24" y="209" fill="#6f837c" style="font-size:8.2px;letter-spacing:.9px">SOURCE REPOS</text>
-<text class="met" x="102" y="196" font-size="21" fill="#f6b45a">4</text>
+<text class="met" x="102" y="196" font-size="21" fill="#f6b45a">5</text>
 <text class="lbl" x="102" y="209" fill="#6f837c" style="font-size:8.2px;letter-spacing:.9px">OSS PRs</text>
 <g>
 <rect x="184.0" y="128.0" width="9.2" height="9.2" rx="2.2" fill="#111c21"/>
