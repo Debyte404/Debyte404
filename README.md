@@ -1,7 +1,7 @@
 <p align="center"><a href="https://debyte.space"><img src="api/hero.svg" width="100%" alt="Ankit Chetri - cat-coded builder turning ideas into working systems; open to research apprenticeships and internships"></a></p>
 
 <p align="center">
-<a href="https://debyte.space"><b>Website</b></a> &nbsp;·&nbsp; <a href="https://github.com/Debyte404"><b>GitHub</b></a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/ankit-chetri-debyte-910b46300/"><b>LinkedIn</b></a> &nbsp;·&nbsp; <a href="https://orcid.org/0009-0004-2672-3503"><b>ORCID</b></a> &nbsp;·&nbsp; <a href="mailto:ankit.byte.404@gmail.com">ankit.byte.404@gmail.com</a> &nbsp;·&nbsp; Jaipur, India
+<a href="https://debyte.space"><b>Website</b></a> &nbsp;·&nbsp; <a href="https://github.com/Debyte404"><b>GitHub</b></a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/ankit-chetri-debyte-910b46300/"><b>LinkedIn</b></a> &nbsp;·&nbsp; <a href="https://orcid.org/0009-0004-2672-3503"><b>ORCID</b></a> &nbsp;·&nbsp; <a href="https://drive.google.com/file/d/1oZzJXBH-rjmzZ3gGgn4evf0JkhwsEEQ1/view"><b>Résumé</b></a> &nbsp;·&nbsp; <a href="mailto:ankit.byte.404@gmail.com">ankit.byte.404@gmail.com</a> &nbsp;·&nbsp; Jaipur, India
 </p>
 
 ## Upstream
@@ -76,7 +76,7 @@
 ---
 
 <p align="center">
-<a href="mailto:ankit.byte.404@gmail.com"><b>Email</b></a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/ankit-chetri-debyte-910b46300/"><b>LinkedIn</b></a> &nbsp;·&nbsp; <a href="https://debyte.space"><b>debyte.space</b></a> &nbsp;·&nbsp; <a href="https://github.com/Debyte404"><b>GitHub</b></a> &nbsp;·&nbsp; <a href="https://orcid.org/0009-0004-2672-3503"><b>ORCID</b></a>
+<a href="mailto:ankit.byte.404@gmail.com"><b>Email</b></a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/ankit-chetri-debyte-910b46300/"><b>LinkedIn</b></a> &nbsp;·&nbsp; <a href="https://debyte.space"><b>debyte.space</b></a> &nbsp;·&nbsp; <a href="https://github.com/Debyte404"><b>GitHub</b></a> &nbsp;·&nbsp; <a href="https://orcid.org/0009-0004-2672-3503"><b>ORCID</b></a> &nbsp;·&nbsp; <a href="https://drive.google.com/file/d/1oZzJXBH-rjmzZ3gGgn4evf0JkhwsEEQ1/view"><b>Résumé</b></a>
 </p>
 
 <p align="center"><b>Open to</b> research apprenticeships and internships.</p>
