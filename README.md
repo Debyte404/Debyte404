@@ -22,6 +22,37 @@
 
 <br>
 
+## &#128640; Open Source Contributions
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/NVIDIA/warp/pull/2539">NVIDIA / Warp</a> <sub>PR #2539</sub></h3>
+      <p>Sum-factorized matrix-free FEM assembly: replaced the generic O(P³Q³) node pass with 1D Lagrange contractions on tensor-product cells, with eligibility checks and generic fallback.</p>
+      <sub>1.35-1.74× faster assembly · 8 Lean 4 theorems · merged Dec 2026</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/google-deepmind/mujoco_warp/pull/2121">Google DeepMind / MuJoCo Warp</a> <sub>PR #2121</sub></h3>
+      <p>Zero-damping Euler fast path: device-side damping check + CUDA-graph-capturable branch skips the redundant implicit solve.</p>
+      <sub>1.82× faster (25,329 → 46,086 steps/s on a 200-link chain) · damped models unchanged · merged Dec 2026</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/open2c/polychrom/pull/88">open2c / polychrom</a> <sub>PR #88</sub></h3>
+      <p>Topology-preservation fixes and conservative spatial grids for simplify, mutual simplify, and linking-number checks.</p>
+      <sub>2.0-3.1× faster simplify · up to 6,398× faster linking checks · 11 Lean 4 theorems · merged Dec 2026</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/nv-tlabs/3dgrut/pull/281">NVIDIA Spatial Intelligence Lab / 3DGRUT</a> <sub>PR #281</sub></h3>
+      <p>Fixed upside-down USD export for −Y camera-down; O(1)-conditioned normalization rewrite, continuous heading, and 12 CI-wired tests.</p>
+      <sub>float32 det(R): 0.9737 → 0.999999985 · 8 Lean 4 theorems · merged Dec 2026</sub>
+    </td>
+  </tr>
+</table>
+
+<br>
+
 <table>
   <tr>
     <td width="62%" valign="top">
@@ -153,17 +184,7 @@
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Debyte404/CGIT">CGIT</a></h3>
-      <p>Git-like version control system written in C.</p>
-      <p>
-        <img alt="C" src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white">
-        <img alt="SHA-1" src="https://img.shields.io/badge/SHA--1-111827?style=flat-square">
-        <img alt="Filesystems" src="https://img.shields.io/badge/Filesystems-4B5563?style=flat-square">
-      </p>
-      <sub>Repository initialization, object hashing/storage, cat-file, index, tree, commit, log, and checkout milestones.</sub>
-    </td>
-    <td width="50%" valign="top">
+    <td colspan="2" width="100%" valign="top">
       <h3><a href="https://github.com/Debyte404/randomize-hackthon">ShadowIntern</a></h3>
       <p>Hackathon-winning work-simulation game with a retro workstation layer.</p>
       <p>
@@ -175,35 +196,6 @@
     </td>
   </tr>
 
-</table>
-
-## &#128640; Open Source Contributions
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/NVIDIA/warp/pull/2539">NVIDIA / Warp</a> <sub>PR #2539</sub></h3>
-      <p>Sum-factorized matrix-free FEM assembly: replaced the generic O(P³Q³) node pass with 1D Lagrange contractions on tensor-product cells, with eligibility checks and generic fallback.</p>
-      <sub>1.35-1.74× faster assembly · 8 Lean 4 theorems · merged Dec 2026</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/google-deepmind/mujoco_warp/pull/2121">Google DeepMind / MuJoCo Warp</a> <sub>PR #2121</sub></h3>
-      <p>Zero-damping Euler fast path: device-side damping check + CUDA-graph-capturable branch skips the redundant implicit solve.</p>
-      <sub>1.82× faster (25,329 → 46,086 steps/s on a 200-link chain) · damped models unchanged · merged Dec 2026</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/open2c/polychrom/pull/88">open2c / polychrom</a> <sub>PR #88</sub></h3>
-      <p>Topology-preservation fixes and conservative spatial grids for simplify, mutual simplify, and linking-number checks.</p>
-      <sub>2.0-3.1× faster simplify · up to 6,398× faster linking checks · 11 Lean 4 theorems · merged Dec 2026</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/nv-tlabs/3dgrut/pull/281">NVIDIA Spatial Intelligence Lab / 3DGRUT</a> <sub>PR #281</sub></h3>
-      <p>Fixed upside-down USD export for −Y camera-down; O(1)-conditioned normalization rewrite, continuous heading, and 12 CI-wired tests.</p>
-      <sub>float32 det(R): 0.9737 → 0.999999985 · 8 Lean 4 theorems · merged Dec 2026</sub>
-    </td>
-  </tr>
 </table>
 
 ## &#128008; Experience
@@ -263,21 +255,6 @@
     <td width="25%" align="center">
       <b>Certificate of Recognition</b><br>
       <sub>CodeTantra · ESP32 security research &amp; responsible disclosure · Oct 2026</sub>
-    </td>
-  </tr>
-</table>
-
-## &#128008; Education
-
-<table>
-  <tr>
-    <td width="70%" valign="top">
-      <b>Manipal University Jaipur</b><br>
-      <sub>B.Tech in Computer Science &amp; Engineering · GPA 8.33 · 2025 - 2029</sub><br>
-      <sub>Open to research apprenticeships and internships.</sub>
-    </td>
-    <td width="30%" valign="top" align="right">
-      <sub>Jaipur, India</sub>
     </td>
   </tr>
 </table>
