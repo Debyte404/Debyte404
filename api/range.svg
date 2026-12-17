@@ -38,16 +38,16 @@
 <text class="lbl" x="24" y="44" fill="#f6b45a">FIG. 03 — RANGE / PUBLIC CODE FOOTPRINT</text>
 <text class="title" x="24" y="90" font-size="33" fill="#eef4ef">What I write here.</text>
 <text class="sans" x="24" y="118" font-size="13" fill="#a4b4ad">Bytes across 32 public source repositories, live from the GitHub API.</text>
-<text class="lbl" x="856" y="44" text-anchor="end" fill="#6f837c">UPDATED 2026-12-16</text>
+<text class="lbl" x="856" y="44" text-anchor="end" fill="#6f837c">UPDATED 2026-12-17</text>
 <circle cx="132" cy="226" r="80" fill="none" stroke="#18272e"/>
 <circle cx="132" cy="226" r="80" fill="none" stroke="#f6b45a" stroke-width="1" opacity=".26" stroke-dasharray="2 9" class="draw"/>
-<circle cx="132" cy="226" r="64" fill="none" stroke="#f1e05a" stroke-width="22" stroke-linecap="round" stroke-dasharray="167.30 234.83" stroke-dashoffset="-0.00" transform="rotate(-90 132 226)"/>
-<circle cx="132" cy="226" r="64" fill="none" stroke="#e34c26" stroke-width="22" stroke-linecap="round" stroke-dasharray="80.17 321.95" stroke-dashoffset="-169.90" transform="rotate(-90 132 226)"/>
-<circle cx="132" cy="226" r="64" fill="none" stroke="#f34b7d" stroke-width="22" stroke-linecap="round" stroke-dasharray="35.61 366.52" stroke-dashoffset="-252.67" transform="rotate(-90 132 226)"/>
-<circle cx="132" cy="226" r="64" fill="none" stroke="#3572A5" stroke-width="22" stroke-linecap="round" stroke-dasharray="34.28 367.85" stroke-dashoffset="-290.87" transform="rotate(-90 132 226)"/>
-<circle cx="132" cy="226" r="64" fill="none" stroke="#563d7c" stroke-width="22" stroke-linecap="round" stroke-dasharray="29.25 372.87" stroke-dashoffset="-327.75" transform="rotate(-90 132 226)"/>
-<circle cx="132" cy="226" r="64" fill="none" stroke="#3178c6" stroke-width="22" stroke-linecap="round" stroke-dasharray="13.27 388.86" stroke-dashoffset="-359.60" transform="rotate(-90 132 226)"/>
-<circle cx="132" cy="226" r="64" fill="none" stroke="#6e7681" stroke-width="22" stroke-linecap="round" stroke-dasharray="24.06 378.07" stroke-dashoffset="-375.47" transform="rotate(-90 132 226)"/>
+<circle cx="132" cy="226" r="64" fill="none" stroke="#f1e05a" stroke-width="22" stroke-linecap="round" stroke-dasharray="167.27 234.86" stroke-dashoffset="-0.00" transform="rotate(-90 132 226)"/>
+<circle cx="132" cy="226" r="64" fill="none" stroke="#e34c26" stroke-width="22" stroke-linecap="round" stroke-dasharray="80.16 321.97" stroke-dashoffset="-169.87" transform="rotate(-90 132 226)"/>
+<circle cx="132" cy="226" r="64" fill="none" stroke="#f34b7d" stroke-width="22" stroke-linecap="round" stroke-dasharray="35.60 366.52" stroke-dashoffset="-252.62" transform="rotate(-90 132 226)"/>
+<circle cx="132" cy="226" r="64" fill="none" stroke="#3572A5" stroke-width="22" stroke-linecap="round" stroke-dasharray="34.34 367.79" stroke-dashoffset="-290.82" transform="rotate(-90 132 226)"/>
+<circle cx="132" cy="226" r="64" fill="none" stroke="#563d7c" stroke-width="22" stroke-linecap="round" stroke-dasharray="29.25 372.88" stroke-dashoffset="-327.76" transform="rotate(-90 132 226)"/>
+<circle cx="132" cy="226" r="64" fill="none" stroke="#3178c6" stroke-width="22" stroke-linecap="round" stroke-dasharray="13.26 388.86" stroke-dashoffset="-359.61" transform="rotate(-90 132 226)"/>
+<circle cx="132" cy="226" r="64" fill="none" stroke="#6e7681" stroke-width="22" stroke-linecap="round" stroke-dasharray="24.05 378.07" stroke-dashoffset="-375.47" transform="rotate(-90 132 226)"/>
 <circle cx="132" cy="226" r="49.0" fill="#0d161a"/>
 <text class="met" x="132" y="229" text-anchor="middle" font-size="25" fill="#eef4ef">8.4</text>
 <text class="lbl" x="132" y="245" text-anchor="middle" fill="#6f837c">MB · 32 REPOS</text>
