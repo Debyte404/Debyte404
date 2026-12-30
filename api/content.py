@@ -1,121 +1,90 @@
 """Curated content for the generated README graphics.
 
-Live numbers (languages, contributions, stars, followers) come from
-api/data/stats.json; PR metrics and project descriptions are curated here.
+Live numbers (merged PR count, production PR count) come from
+api/data/stats.json; PR metrics and project highlights are curated here.
 """
 
 PRS = [
     dict(
         key="warp",
-        org="NVIDIA / WARP",
+        org="NVIDIA · WARP",
         pr="PR #2539",
         metric="1.35–1.74×",
         metric_label="faster matrix-free FEM assembly",
-        lines=[
-            "Sum-factorized 1D Lagrange contractions replace the",
-            "O(P³Q³) node pass, with a generic fallback.",
-        ],
-        foot="8 Lean 4 theorems · fallback-safe",
-        accent="#3572A5",
+        note="8 Lean 4 proofs",
+    ),
+    dict(
+        key="g3d",
+        org="NVIDIA SPATIAL INTELLIGENCE LAB · 3DGRUT",
+        pr="PR #281",
+        metric="−Y → +Y",
+        metric_label="upside-down USD export fixed",
+        note="8 Lean 4 proofs · 12 tests",
+    ),
+    dict(
+        key="nemoclaw",
+        org="NVIDIA · NEMOCLAW",
+        pr="PR #15386",
+        metric="1,415–1,838×",
+        metric_label="faster snapshot manifest validation",
+        note="up to 6,058× at 40k entries",
     ),
     dict(
         key="mujoco",
         org="GOOGLE DEEPMIND · MUJOCO WARP",
         pr="PR #2121",
         metric="1.82×",
-        metric_label="faster zero-damping Euler",
-        lines=[
-            "Skips the implicit damping solve when all damping",
-            "is zero. Damped models unchanged.",
-        ],
-        foot="CUDA-graph capturable · 25k → 46k steps/s",
-        accent="#3572A5",
+        metric_label="faster zero-damping Euler steps",
+        note="25k → 46k steps/s",
     ),
     dict(
         key="polychrom",
-        org="OPEN2C / POLYCHROM",
+        org="OPEN2C · POLYCHROM",
         pr="PR #88",
-        metric="6,398×",
-        metric_label="faster linking checks",
-        lines=[
-            "Spatial grids replace quadratic scans; fixed",
-            "closing-edge and 2-point ring bugs.",
-        ],
-        foot="2.0–3.1× simplify · 11 Lean 4 theorems",
-        accent="#f34b7d",
-    ),
-    dict(
-        key="g3d",
-        org="NVIDIA SPATIAL INTELLIGENCE LAB / 3DGRUT",
-        pr="PR #281",
-        metric="0.999999985",
-        metric_label="upside-down USD export fixed",
-        lines=[
-            "O(1)-conditioned rotation rewrite with continuous heading,",
-            "12 CI-wired tests, 8 Lean 4 theorems.",
-        ],
-        foot="float32 det(R) 0.9737 → 0.999999985",
-        accent="#3572A5",
-    ),
-    dict(
-        key="nemoclaw",
-        org="NVIDIA / NEMOCLAW",
-        pr="PR #15386",
-        metric="1,838×",
-        metric_label="faster snapshot manifest validation",
-        lines=[
-            "Sorted-set range lookup replaces the quadratic path-conflict",
-            "scan. Moved from #15295 as a signed replay; reopened and merged.",
-        ],
-        foot="10,000 entries: 7.79 s → 4.24 ms · 332,498-manifest oracle · 3 Lean 4 theorems",
-        accent="#dea584",
+        metric="2.0–3.1×",
+        metric_label="faster topology simplification",
+        note="up to 6,398× linking checks",
     ),
 ]
 
 PROJECTS = [
     dict(
-        key="lumenfold",
-        label="LUMENFOLD / ONGOING RESEARCH",
-        right="C++17 · PYTHON · CMAKE",
-        title="Wave-corrected caustics over photon splatting.",
+        key="shomei",
+        label="SHOMEI · 3D POINT CLOUD REGISTRATION",
+        stack="C11 · PYTHON · NUMPY · PYTORCH · LEAN 4",
+        title="Low-overlap 3D registration on a 2.9 ms budget.",
         metrics=[
-            ("0.917", "correlation"),
-            ("99.9%", "core coverage"),
-            ("36 ms", "bakes vs 34 s SPPM"),
+            ("40.78% → 51.54%", "pose success within 2.9 ms"),
+            ("2.36 → 1.09 ms", "median CPU verification"),
         ],
-        lines=[
-            "Fold-aware caustic estimator with a band-local Airy profile and flux conservation.",
-            "Benchmarked vs PBRT-v4 SPPM, Blender Cycles, and Mitsuba 3 · co-authored 26-page paper.",
+        note="1,256 3DLoMatch pairs · 299 ETH3D pairs · 25 Lean 4 theorems · preprint draft",
+        chart=[
+            ("Mutual RANSAC", 40.78, False),
+            ("Geometric filter", 49.06, False),
+            ("Three finalists", 49.51, False),
+            ("Split shortlist", 51.54, True),
         ],
+    ),
+    dict(
+        key="lumenfold",
+        label="LUMENFOLD · CAUSTICS",
+        right="FIRST AUTHOR · 2026",
+        title=["Wave-corrected caustics", "over photon splatting."],
+        metrics=[
+            ("0.917", "correlation vs 810k-ray trace"),
+            ("36 ms", "bake vs 34 s SPPM (one scene)"),
+        ],
+        note="Benchmarked vs Cycles and PBRT-v4 SPPM · 26-page preprint.",
     ),
     dict(
         key="meantendo",
-        label="MEANTENDO / HARDWARE",
+        label="MEANTENDO · ESP32",
         right="2026",
-        title=["ESP32 handheld, BLE pad,", "ESP-NOW multiplayer mesh."],
-        lines=[
-            "17 apps · sub-2ms P2P · snapback filter",
-            "Xbox BLE pad · OTA · zero-buffer raster",
+        title=["Handheld console with", "sub-2 ms wireless multiplayer."],
+        metrics=[
+            ("<2 ms", "ESP-NOW P2P multiplayer"),
+            ("17", "apps & games"),
         ],
-    ),
-    dict(
-        key="raytracing",
-        label="RAYTRACING / GRAPHICS",
-        right="UNITY",
-        title=["GPU raytracer in Unity", "compute shaders."],
-        lines=[
-            "Per-pixel compute dispatch · analytic",
-            "ray-sphere hits · packed material buffers",
-        ],
-    ),
-    dict(
-        key="shadowintern",
-        label="SHADOWINTERN / GAME",
-        right="2ND PLACE",
-        title=["Hackathon-winning", "work-simulation game."],
-        lines=[
-            "Win98 workstation layer · persisted state",
-            "XP · achievements · procedural audio",
-        ],
+        note="ESP32 · BLE gamepad · OTA · zero-buffer line raster.",
     ),
 ]
